@@ -1,0 +1,36 @@
+form {
+  max-width: 400px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+.form-input {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.form-input label {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #333;
+  margin-right: 1rem;
+}
+
+.form-input input[type="color"] {
+  width: 50px;
+  height: 30px;
+  border: none;
+  cursor: pointer;
+  background: transparent;
+}
+
+form:hover {
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+  transition: box-shadow 0.3s ease;
+}

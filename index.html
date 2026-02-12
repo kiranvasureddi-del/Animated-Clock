@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canvas</title>
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="stylesheet" href="index.css">
+    <style>
+        canvas{
+            border:1px solid black;
+        }
+    </style>
+</head>
+<body>
+    <!-- <h1>Canvas</h1>
+    <canvas id="my_canvas" width="600" height="600"></canvas>
+     -->
+    <canvas id="canvas" width="500" height="500"></canvas>
+    <h2>Clock Style</h2>
+    <form>
+        <div class="form-input">
+            <label for="face-color">Face color:</label>
+            <input type="color" value="#f8f8f8" id="face-color">
+        </div>
+        <div class="form-input">
+            <label for="Border-color">Border color:</label>
+            <input type="color" value="#f2f5f7" id="border-color">
+        </div>
+        <div class="form-input">
+            <label for="Number-lines-color">Number lines color:</label>
+            <input type="color" value="#000000" id="Number-lines-color">
+        </div>
+        <div class="form-input">
+            <label for="large-hands-color">Large hands color:</label>
+            <input type="color" value="#000000" id="large-hands-color">
+        </div>
+        <div class="form-input">
+            <label for="second-hand-color">Second hand color:</label>
+            <input type="color" value="#ff0000" id="second-hand-color">
+        </div>
+    </form>
+    <button id="save-button">Save As Image</button>
+</body>
+<script src="index.js"></script>
+</html>
